@@ -1,0 +1,14 @@
+{
+  "name": "paulintrognon",
+  "description": "Paulin Trognon's Claude Code plugins",
+  "owner": {
+    "name": "Paulin Trognon"
+  },
+  "plugins": [
+    {
+      "name": "skills",
+      "source": "./",
+      "description": "Personal Claude Code skills"
+    }
+  ]
+}
