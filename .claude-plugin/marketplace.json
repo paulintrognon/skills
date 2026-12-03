@@ -6,7 +6,7 @@
   },
   "plugins": [
     {
-      "name": "skills",
+      "name": "paulin",
       "source": "./",
       "description": "Personal Claude Code skills"
     }
